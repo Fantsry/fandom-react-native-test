@@ -1,12 +1,52 @@
 /**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
+ * Fandom-style Game Wiki Theme
+ * Dark theme similar to Fandom/Fandom.com
  */
 
 import { Platform } from 'react-native';
 
+// Fandom-inspired dark theme colors
+export const WikiColors = {
+  // Background colors
+  bgPrimary: '#0d0d0d',      // Main background (almost black)
+  bgSecondary: '#1a1a1a',    // Card/panel background
+  bgTertiary: '#262626',     // Elevated surfaces
+  bgHover: '#2d2d2d',        // Hover states
+  
+  // Accent colors (Fandom uses purple/pink)
+  accent: '#fa005a',         // Fandom pink/red accent
+  accentHover: '#ff1a6b',
+  accentSecondary: '#00d6d6', // Cyan/teal secondary
+  
+  // Text colors
+  textPrimary: '#f2f2f2',    // Main text (white-ish)
+  textSecondary: '#a0a0a0',  // Secondary text
+  textMuted: '#6b6b6b',      // Muted/placeholder text
+  textLink: '#00d6d6',       // Link color (cyan)
+  
+  // Border colors
+  border: '#333333',
+  borderLight: '#404040',
+  
+  // Category colors
+  category: {
+    characters: '#ff5a1f',
+    locations: '#34c759',
+    items: '#ffd60a',
+    lore: '#8b5cf6',
+    enemies: '#ff3b30',
+  },
+  
+  // Severity/Status colors
+  success: '#34c759',
+  warning: '#ffd60a',
+  error: '#ff3b30',
+  info: '#0a84ff',
+};
+
+// Legacy colors for compatibility
 const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+const tintColorDark = '#fa005a'; // Fandom pink
 
 export const Colors = {
   light: {
@@ -18,24 +58,20 @@ export const Colors = {
     tabIconSelected: tintColorLight,
   },
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
+    text: '#f2f2f2',
+    background: '#0d0d0d',
     tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
+    icon: '#a0a0a0',
+    tabIconDefault: '#6b6b6b',
     tabIconSelected: tintColorDark,
   },
 };
 
 export const Fonts = Platform.select({
   ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
     sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
     serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
     rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
     mono: 'ui-monospace',
   },
   default: {
